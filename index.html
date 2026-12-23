@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Franchini DJ</title>
 <meta name="description" content="Giosuè Fabio Franchini, Italian DJ and producer. Elegant international, house, tribal and soulful music. Milano, Formentera, Montecarlo.">
-<meta name="theme-color" content="#2a0e12">
+<meta name="theme-color" content="#1d090c">
 <meta property="og:title" content="Franchini DJ">
 <meta property="og:description" content="Elegant, eclectic, international. Milano, Formentera, Montecarlo.">
 <meta property="og:image" content="https://djfranchini.com/img/logo-card.png">
@@ -15,101 +15,112 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Figtree:wght@300;400;500&display=swap">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash&&Element.prototype.animate&&(performance.getEntriesByType('navigation')[0]||{}).type!=='back_forward')document.documentElement.classList.add('apri')</script>
 <style>
-:root{color-scheme:dark;--wine:#2a0e12;--deep:#1d090c;--rose:#5a1f24;--cream:#f8ecdc;--soft:#dcc3ad;--gold:#e8c27a;
---foil:linear-gradient(105deg,#b98436 0%,#f3d796 18%,#fffbe8 27%,#e2b45f 38%,#a9742b 52%,#f0d08a 68%,#fffdf0 76%,#d6a450 88%,#b98436 100%)}
+:root{color-scheme:dark;--deep:#1d090c;--wine:#260c11;--bordeaux:#3d111a;--cream:#f8ecdc;--soft:#dcc3ad;--gold:#e3bd78;
+--foil:linear-gradient(100deg,#c4934a 0%,#f0d59a 24%,#fdf3d6 36%,#e0b768 52%,#c08d43 70%,#efd296 88%,#c4934a 100%);
+--serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--side:max(7vw,22px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--wine);color:var(--cream);font:300 17px/1.7 Figtree,"Helvetica Neue",sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;background:var(--deep)}
+body{margin:0;background:var(--deep);color:var(--cream);font:300 17px/1.75 Figtree,"Helvetica Neue",sans-serif;overflow-x:clip}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-h1,h2,.places b{font-family:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
-h1,h2{background:var(--foil) 0 0/220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance;padding-bottom:.12em}
-h2{font-size:clamp(26px,2.9vw,36px)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,2.7vw,36px);background:var(--foil) 0 0/160% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance;padding-bottom:.12em}
 p{margin:0 0 1.2em}
-.band{padding:clamp(64px,9vw,128px) max(6vw,22px)}
-.in{max-width:1160px;margin:auto}
+.band{padding:clamp(84px,11vw,168px) var(--side)}
+.in{max-width:1120px;margin:auto}
 
-.hero{min-height:min(100svh,900px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);position:relative;background:var(--deep)}
-header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px max(6vw,22px)}
-nav{display:flex;gap:28px}
+/* apertura: il cerchio della G diventa la cornice del video */
+.hero{min-height:min(100svh,920px);position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:4vw;padding:96px var(--side) 56px;background:radial-gradient(circle at 70% 48%,#4a1520 0,#300e16 36%,var(--deep) 72%)}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px var(--side)}
+nav{display:flex;gap:36px}
 nav a{text-decoration:none;padding:10px 0}
 nav a:hover{color:var(--gold)}
-.lang{display:flex;gap:4px}
-.lang button{font:400 15px Figtree,sans-serif;min-width:44px;min-height:44px;background:none;border:0;border-bottom:1px solid transparent;color:var(--cream);cursor:pointer}
-.lang button:hover{color:var(--gold)}
-.lang [aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
-.title{align-self:center;padding:110px 24px 60px max(6vw,22px);position:relative}
-h1{background:none;padding:0;max-width:560px}
-.mark{display:block;width:clamp(72px,7vw,96px);margin:0 0 26px -4px;fill:none;stroke:url(#au);stroke-width:2.6}
-.mark path:not(.spark){stroke-dasharray:1;animation:draw 2.2s ease-in-out backwards}
-.mark path:nth-of-type(2){animation-delay:1.3s}
-.spark{fill:url(#au);stroke:none;transform-box:fill-box;transform-origin:center;animation:tw 4s ease-in-out infinite}
-.name{display:block;max-width:324px;aspect-ratio:331/102;background:var(--foil) 0 0/220% 100%;-webkit-mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;animation:foil 9s ease-in-out infinite alternate}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.lang{display:flex;gap:4px;margin-left:-11px}
+.lang button{font:400 15px Figtree,sans-serif;min-width:44px;min-height:44px;background:none;border:0;color:var(--soft);cursor:pointer}
+.lang button:hover,.lang [aria-pressed=true]{color:var(--gold)}
+.lang [aria-pressed=true]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:1px}
+.mark{display:block;width:clamp(68px,6.4vw,88px);margin:0 0 26px -3px;fill:none;stroke:url(#au);stroke-width:2.6}
+.spark{fill:url(#au);stroke:none;transform-box:fill-box;transform-origin:center;animation:tw 5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.6;transform:scale(.8)}50%{opacity:1;transform:scale(1.12)}}
+.name{display:block;max-width:324px;aspect-ratio:331/102;background:var(--foil) 0 0/200% 100%;-webkit-mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;animation:foil 12s ease-in-out infinite alternate}
 @keyframes foil{to{background-position:100% 0}}
-.title p{font-size:clamp(18px,1.6vw,21px);max-width:27em;margin:1.5em 0 2em;color:var(--soft)}
-.portrait{position:relative;overflow:hidden}
-.portrait video{position:absolute;inset:0;width:100%;height:calc(100% - 4px);object-fit:cover;object-position:42% 30%}
-.portrait::after{content:"";position:absolute;inset:0 0 -1px;background:linear-gradient(90deg,var(--deep),#1d090c00 38%),linear-gradient(0deg,#1d090cb0,#1d090c00 40%),linear-gradient(180deg,#1d090cd0,#1d090c00 20%)}
-.pause{position:absolute;z-index:1;right:14px;bottom:14px;width:44px;height:44px;padding:11px;background:#1d090c80;border:0;border-radius:50%;cursor:pointer}
-.pause svg{display:block;fill:none;stroke:var(--cream);stroke-width:1.6}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.title p{font-size:clamp(17px,1.35vw,19px);max-width:25em;margin:1.8em 0 2.2em;color:var(--soft)}
+.portrait{justify-self:end;position:relative;width:min(100%,76svh,680px)}
+.disc{position:relative;aspect-ratio:1}
+.lens{position:absolute;inset:7.5%;border-radius:50%;overflow:hidden;background:#12060a;box-shadow:0 40px 90px -30px #0c0305}
+.lens video{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02)}
+.lens::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 90px 10px #1d090ca8}
+.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:url(#au);stroke-width:.55}
+.ring .via{visibility:hidden}
+.apri .ring .via{visibility:visible}
+.apri .disc{z-index:50}
+.apri body::before{content:"";position:fixed;inset:0;z-index:40;background:radial-gradient(circle at 50% 46%,#451420,var(--deep) 75%);animation:sipario .01s 6s forwards}
+@keyframes sipario{to{visibility:hidden}}
+.pause{position:absolute;right:2%;bottom:2%;width:44px;height:44px;padding:12px;background:none;border:0;border-radius:50%;cursor:pointer}
+.pause svg{display:block;fill:none;stroke:var(--gold);stroke-width:1.4}
 .pause .p2,.pause.off .p1{display:none}.pause.off .p2{display:inline}
-.pic{overflow:hidden;height:clamp(420px,46vw,640px)}
-.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-.pic.tall{height:clamp(320px,34vw,460px);margin-top:36px}.pic.tall img{object-position:46% 30%}
-.pic img,.places img,.contact>img{animation:drift 16s ease-in-out infinite alternate}
-@keyframes drift{from{transform:scale(1)}to{transform:scale(1.07)}}
-@keyframes tw{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}
 
-.btn{display:inline-block;padding:13px 30px;text-decoration:none;font-weight:500;color:#2a0e12;background:var(--foil) 0 0/220% 100%;transition:background-position .7s}
-.btn:hover{background-position:100% 0}
-.row{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
-.row a:not(.btn){padding:12px 0;text-underline-offset:6px;text-decoration-color:var(--gold);text-decoration-thickness:1px}
+.btn{display:inline-block;padding:14px 32px;text-decoration:none;font-weight:400;color:var(--gold);border:1px solid #c4934a;background:linear-gradient(100deg,#f0d59a,#d9ab5c) 0 100%/100% 0 no-repeat;transition:background-size .45s cubic-bezier(.2,.7,.2,1),color .3s}
+.btn:hover,.btn:active{background-size:100% 100%;color:#260c11}
+.row{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center}
+.row a:not(.btn){padding:12px 0;text-underline-offset:7px;text-decoration-color:var(--gold);text-decoration-thickness:1px}
+.pic{overflow:hidden}
+.pic img,.pic video{width:100%;height:100%;object-fit:cover;display:block}
+.pic img,.places img{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.05)}}
 
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,7vw,100px)}
-.two p:last-child{margin:0}
+.about{background:var(--deep)}
+.about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,8vw,120px);align-items:center}
+.about .pic{aspect-ratio:4/5}.about .pic img{object-position:44% 30%}
+.about h2{margin-bottom:1em}
+.about p{color:var(--soft);max-width:34em}
+.about .lead{font:400 clamp(18px,1.55vw,21px)/1.6 var(--serif);font-variation-settings:'opsz' 30;color:var(--cream);margin-bottom:1.4em}
+.about p:last-child{margin:0}
 
-.places{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:6px;background:var(--deep)}
-.places figure{margin:0;position:relative;height:clamp(300px,42vw,580px);overflow:hidden}
+.places{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);padding:0 var(--side) clamp(84px,11vw,168px);max-width:1560px;margin:auto}
+.places figure{margin:0}
+.places .f{height:clamp(280px,36vw,540px);overflow:hidden}
 .places img{width:100%;height:100%;object-fit:cover;display:block}
-.places figure::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(0deg,#1d090ce0,#1d090c00)}
-.places figcaption{position:absolute;z-index:1;left:22px;bottom:16px}
-.places b{font-size:clamp(18px,1.6vw,22px)}
+.places figcaption{font:400 clamp(18px,1.5vw,21px)/1.3 var(--serif);text-align:center;padding-top:18px;color:var(--gold)}
 
-.music{background:#e1d3ae;color:#2a0e12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);font-weight:400}
-.music .txt{padding:clamp(56px,7vw,104px) 0 clamp(56px,7vw,104px) max(6vw,22px);max-width:640px;align-self:center}
-.music h2{background:none;color:#5a1f24;margin-bottom:.5em}
-.music video{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:40% 50%;display:block}
-.music .btn{background:#2a0e12;color:#f3d796}
-.music .btn:hover{background:#5a1f24}
-.music :focus-visible{outline-color:#5a1f24}
+.music{background:linear-gradient(160deg,#4a1520,var(--bordeaux) 45%,#2a0c13)}
+.music .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,8vw,120px);align-items:center}
+.music h2{margin-bottom:.8em}
+.music p{max-width:33em;margin-bottom:2.2em}
+.music .pic{aspect-ratio:1}.music video{object-position:40% 50%}
 
-.events ul{list-style:none;margin:0;padding:0}
-.events li{font:400 clamp(19px,1.8vw,23px)/1.3 "Bodoni Moda",Didot,Georgia,serif;padding:.6em 0;border-bottom:1px solid #e8c27a55}
-.events h2{margin-bottom:.6em}.events .two{align-items:center}
+/* la carta dei servizi, come un menu */
+.events .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,8vw,120px);align-items:center}
+.events .pic{aspect-ratio:4/5}.events .pic img{object-position:50% 30%}
+.menu{text-align:center}
+.menu .st{display:block;width:26px;margin:0 auto 26px;fill:var(--gold)}
+.menu ul{list-style:none;margin:2.2em 0 0;padding:0}
+.menu li{font:400 clamp(18px,1.6vw,22px)/1.35 var(--serif);font-variation-settings:'opsz' 30;padding:.72em 0}
 
-.contact{background:#070304;position:relative;overflow:hidden;padding-block:clamp(110px,15vw,210px)}
+.contact{background:#070304;position:relative;overflow:hidden;padding-block:clamp(120px,16vw,230px)}
 .contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .contact .in{position:relative}
-.mail{display:inline-block;font-size:clamp(20px,3vw,32px);margin:.7em 0 1.2em;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--gold);overflow-wrap:anywhere}
+.mail{display:inline-block;font:400 clamp(20px,2.3vw,28px)/1.4 var(--serif);margin:.9em 0 1.5em;text-decoration-thickness:1px;text-underline-offset:.35em;text-decoration-color:var(--gold);overflow-wrap:anywhere}
 @media(max-width:760px){
 nav{display:none}
-.hero{grid-template-columns:minmax(0,1fr);min-height:0}
-.portrait{order:-1;height:min(118vw,62svh)}
-.portrait::after{background:linear-gradient(0deg,var(--deep) 2%,#1d090c00 45%),linear-gradient(180deg,#1d090cb0,#1d090c00 25%)}
-.title{padding:20px 22px 64px;z-index:1}
-.two,.places{grid-template-columns:minmax(0,1fr)}
-.places figure{height:112vw}.places figure:nth-child(2){height:86vw}
-.music{grid-template-columns:minmax(0,1fr)}
-.music .txt{padding:64px 22px 24px}
-.music video{min-height:0;height:84vw}
-.pic{height:116vw}.pic.tall{height:92vw}
-.contact{padding:72px 22px 290px}.contact>img{inset:auto 0 0;height:300px;object-position:70% 50%}
-h1{max-width:205px}
+header{justify-content:center;padding-top:14px}.lang{margin:0}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0;gap:30px;padding:74px 22px 76px;background:radial-gradient(circle at 50% 28%,#4a1520 0,#300e16 38%,var(--deep) 74%)}
+.portrait{order:-1;justify-self:center;width:min(100%,56svh)}
+.title{text-align:center}
+.mark{display:none}
+.ring{stroke-width:.95}
+.name{margin:auto;max-width:236px;aspect-ratio:338/106;-webkit-mask-image:url(img/nome-centrato.svg);mask-image:url(img/nome-centrato.svg)}
+.title p{margin:1.5em auto 2em}
+.about .in,.music .in,.events .in{grid-template-columns:minmax(0,1fr);gap:44px}
+.places{grid-template-columns:minmax(0,1fr);gap:40px}
+.row{gap:12px 14px;font-size:16px}.contact .btn{padding:14px 20px}
+.places .f{height:auto;aspect-ratio:4/5}.places figure:nth-child(2) .f{aspect-ratio:6/5}
+.contact{padding:88px 22px 300px}.contact>img{inset:auto 0 0;height:300px;object-position:70% 50%}
 }
-@media(prefers-reduced-motion:reduce){.name,.mark path,.pic img,.places img,.contact>img{animation:none!important}.btn{transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.name,.spark,.pic img,.places img{animation:none!important}.btn{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -119,40 +130,41 @@ h1{max-width:205px}
 <nav aria-label="Main"><a href="#music" data-t="nMusic">Music</a><a href="#events" data-t="nEvents">Events</a><a href="#contact" data-t="nContact">Contact</a></nav>
 </header>
 <div class="title">
-<h1><svg class="mark" viewBox="-106 -106 212 212" aria-hidden="true"><defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="-100" y1="-70" x2="100" y2="70"><stop stop-color="#b98436"/><stop offset=".25" stop-color="#f3d796"/><stop offset=".42" stop-color="#fff3cf"/><stop offset=".6" stop-color="#d6a450"/><stop offset=".8" stop-color="#f0d08a"/><stop offset="1" stop-color="#b98436"/></linearGradient></defs><path pathLength="1" d="M71.9 -69.4A100 100 0 1 0 100 0H-22"/><path pathLength="1" d="M-22 58V-58H40"/><path class="spark" d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg><span class="name"><span class="vh">Giosuè Fabio Franchini</span></span></h1>
+<h1><svg class="mark" viewBox="-106 -106 212 212" aria-hidden="true"><path pathLength="1" d="M71.9 -69.4A100 100 0 1 0 100 0H-22"/><path pathLength="1" d="M-22 58V-58H40"/><path class="spark" d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg><span class="name"><span class="vh">Giosuè Fabio Franchini</span></span></h1>
 <p data-t="intro">Here you can find the most elegant and emotional music in circulation, in its various forms, with an eclectic and international sound.</p>
 <a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="listen">Listen to my new album</a>
 </div>
-<div class="portrait"><video src="video/console.mp4" poster="img/console.jpg" muted loop playsinline preload="metadata" aria-label="Franchini DJ"></video><button class="pause" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button></div>
+<div class="portrait"><div class="disc"><div class="lens"><video src="video/console.mp4" poster="img/console.jpg" muted loop playsinline preload="metadata" aria-label="Franchini DJ"></video></div><svg class="ring" viewBox="-106 -106 212 212" aria-hidden="true"><defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="-100" y1="-70" x2="100" y2="70"><stop stop-color="#b98436"/><stop offset=".25" stop-color="#f3d796"/><stop offset=".42" stop-color="#fff3cf"/><stop offset=".6" stop-color="#d6a450"/><stop offset=".8" stop-color="#f0d08a"/><stop offset="1" stop-color="#b98436"/></linearGradient></defs><path class="arco" pathLength="1" d="M71.9 -69.4A100 100 0 1 0 100 0"/><path class="via barra" pathLength="1" d="M100 0H-22"/><path class="via effe" pathLength="1" d="M-22 58V-58H40"/><path class="via stella" fill="url(#au)" stroke="none" d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg></div><button class="pause" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button></div>
 </div>
 
 <main>
-<section class="band"><div class="in two">
-<div><h2 data-t="aboutH">An Italian DJ and producer on the French Riviera</h2><div class="pic tall"><img src="img/franchini.jpg" alt="Giosuè Fabio Franchini" loading="lazy"></div></div>
+<section class="band about"><div class="in">
+<div class="pic"><img src="img/franchini.jpg" alt="Giosuè Fabio Franchini" loading="lazy"></div>
 <div>
-<p data-t="about1">Giosuè Fabio Franchini is an Italian DJ and producer active between the French Riviera and the international luxury entertainment circuit. His style is distinguished by an elegant and contemporary approach, blending international music, house, tribal, and soulful sounds into a refined and recognizable sound.</p>
+<h2 data-t="aboutH">An Italian DJ and producer on the French Riviera</h2>
+<p class="lead" data-t="about1">Giosuè Fabio Franchini is an Italian DJ and producer active between the French Riviera and the international luxury entertainment circuit. His style is distinguished by an elegant and contemporary approach, blending international music, house, tribal, and soulful sounds into a refined and recognizable sound.</p>
 <p data-t="about2">Accustomed to performing in exclusive settings, including high-end restaurants, lounges, and prestigious venues, Franchini creates engaging sets that evolve naturally: from more sophisticated atmospheres to more energetic, dancefloor-oriented moments, always maintaining a strong stylistic imprint.</p>
 <p data-t="about3">With a clear direction and a strong focus on sonic aesthetics, Giosuè Fabio Franchini positions himself as an artist capable of combining musical culture, lifestyle, and innovation, bringing a distinctive and recognizable identity to the contemporary music scene.</p>
 </div>
 </div></section>
 
 <div class="places">
-<figure><img src="img/milano.svg" alt="" loading="lazy"><figcaption><b>Milano</b></figcaption></figure>
-<figure><img src="img/montecarlo.svg" alt="" loading="lazy"><figcaption><b>Montecarlo</b></figcaption></figure>
-<figure><img src="img/formentera.svg" alt="" loading="lazy"><figcaption><b>Formentera</b></figcaption></figure>
+<figure><div class="f"><img src="img/milano.svg" alt="" loading="lazy"></div><figcaption>Milano</figcaption></figure>
+<figure><div class="f"><img src="img/montecarlo.svg" alt="" loading="lazy"></div><figcaption>Montecarlo</figcaption></figure>
+<figure><div class="f"><img src="img/formentera.svg" alt="" loading="lazy"></div><figcaption>Formentera</figcaption></figure>
 </div>
 
-<section class="music" id="music"><div class="txt">
+<section class="band music" id="music"><div class="in"><div>
 <h2 data-t="musicH">“YSL”, the recording debut</h2>
 <p data-t="music1">His recording debut comes with “YSL,” a 2026-inspired reinterpretation of Delirium’s “Jesahel.” Created in collaboration with producer Mike Generale, the track perfectly encapsulates his artistic vision: a modern, elegant, and international dance soul sound, designed for sophisticated settings and a global audience.</p>
 <a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="spotify">Open on Spotify</a>
 </div>
-<video src="video/mani.mp4" poster="img/mani.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
-</section>
+<div class="pic"><video src="video/mani.mp4" poster="img/mani.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+</div></section>
 
-<section class="band events" id="events"><div class="in two">
+<section class="band events" id="events"><div class="in">
 <div class="pic"><img src="img/fiori.jpg" alt="Giosuè Fabio Franchini" loading="lazy"></div>
-<div><h2 data-t="eventsH">What can I do for you</h2>
+<div class="menu"><svg class="st" viewBox="21 -77 38 38" aria-hidden="true"><path d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg><h2 data-t="eventsH">What can I do for you</h2>
 <ul>
 <li data-t="e1">The most beautiful animated dinner</li>
 <li data-t="e2">Top class aperitif</li>
@@ -213,6 +225,31 @@ const run=()=>{pause.classList.toggle('off',still);pause.setAttribute('aria-labe
 const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));run()},{rootMargin:'120px'});
 vids.forEach(v=>{v.muted=true;io.observe(v)});
 pause.onclick=()=>{still=!still;run()};
+/* apertura */
+const root=document.documentElement;
+if(root.classList.contains('apri')){
+  const $=s=>document.querySelector(s),disc=$('.disc'),b=disc.getBoundingClientRect(),A=[];
+  if(scrollY>10)root.classList.remove('apri');
+  else{
+    const vw=root.clientWidth,vh=innerHeight,size=Math.min(300,vw*.62),k=size/b.width;
+    const via=`translate(${vw/2-b.left-b.width/2}px,${vh*.46-b.top-b.height/2}px) scale(${k})`;
+    const go=(e,f,o)=>{const a=e.animate(f,{fill:'both',...o});A.push(a);return a};
+    const mano='cubic-bezier(.6,0,.25,1)',apre='cubic-bezier(.7,0,.15,1)',W=2.3;
+    const tratto=(s,delay,duration)=>go($(s),[{strokeDasharray:'0 2'},{strokeDasharray:'1 2'}],{delay,duration,easing:mano});
+    tratto('.arco',150,1050);tratto('.barra',1050,350);tratto('.effe',1000,650);
+    $('.stella').style.cssText='transform-box:fill-box;transform-origin:center';
+    go($('.stella'),[{transform:'scale(0)'},{transform:'scale(1.4)',offset:.45},{transform:'scale(1)'}],{delay:1520,duration:480,easing:'ease-out'});
+    const T=2250,D=1350;
+    go(disc,[{transform:via},{transform:'none'}],{delay:T,duration:D,easing:apre});
+    go($('.ring'),[{strokeWidth:W},{strokeWidth:getComputedStyle($('.ring')).strokeWidth}],{delay:T,duration:D,easing:apre});
+    ['.barra','.effe','.stella'].forEach(s=>go($(s),[{opacity:1},{opacity:0}],{delay:T,duration:450}));
+    go($('.lens'),[{opacity:0},{opacity:1}],{delay:T+250,duration:900,easing:'ease-in-out'});
+    go(root.querySelector('body'),[{opacity:0},{opacity:0,offset:.3},{opacity:1}],{pseudoElement:'::before',direction:'reverse',delay:T+350,duration:950});
+    const fine=()=>{A.forEach(a=>a.cancel());root.classList.remove('apri');['pointerdown','keydown','wheel','touchmove'].forEach(e=>removeEventListener(e,fine))};
+    ['pointerdown','keydown','wheel','touchmove'].forEach(e=>addEventListener(e,fine,{passive:true}));
+    A[5].finished.then(fine,()=>{});
+  }
+}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{set(b.id);try{localStorage.setItem('lang',b.id)}catch(e){}});
 }
 </script>
