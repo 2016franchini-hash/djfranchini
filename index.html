@@ -8,9 +8,10 @@
 <meta name="theme-color" content="#2a0e12">
 <meta property="og:title" content="Franchini DJ">
 <meta property="og:description" content="Elegant, eclectic, international. Milano, Formentera, Montecarlo.">
-<meta property="og:image" content="https://djfranchini.com/img/montecarlo.jpg">
+<meta property="og:image" content="https://djfranchini.com/img/logo-card.png">
 <link rel="canonical" href="https://djfranchini.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232a0e12'/%3E%3Cpath d='M16 3q1 12 13 13-12 1-13 13-1-12-13-13 12-1 13-13z' fill='%23e8c27a'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="img/simbolo.svg">
+<link rel="apple-touch-icon" href="img/icona.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Figtree:wght@300;400;500&display=swap">
@@ -24,7 +25,7 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 h1,h2,.places b{font-family:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 h1,h2{background:var(--foil) 0 0/220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance;padding-bottom:.12em}
-h2{font-size:clamp(34px,4.6vw,56px)}
+h2{font-size:clamp(26px,2.9vw,36px)}
 p{margin:0 0 1.2em}
 .band{padding:clamp(64px,9vw,128px) max(6vw,22px)}
 .in{max-width:1160px;margin:auto}
@@ -39,15 +40,28 @@ nav a:hover{color:var(--gold)}
 .lang button:hover{color:var(--gold)}
 .lang [aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
 .title{align-self:center;padding:110px 24px 60px max(6vw,22px);position:relative}
-h1{font-size:clamp(58px,8.6vw,124px);line-height:1;animation:foil 9s ease-in-out infinite alternate}
+h1{background:none;padding:0;max-width:560px}
+.mark{display:block;width:clamp(72px,7vw,96px);margin:0 0 26px -4px;fill:none;stroke:url(#au);stroke-width:2.6}
+.mark path:not(.spark){stroke-dasharray:1;animation:draw 2.2s ease-in-out backwards}
+.mark path:nth-of-type(2){animation-delay:1.3s}
+.spark{fill:url(#au);stroke:none;transform-box:fill-box;transform-origin:center;animation:tw 4s ease-in-out infinite}
+.name{display:block;max-width:324px;aspect-ratio:331/102;background:var(--foil) 0 0/220% 100%;-webkit-mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;mask:url(img/nome.svg?b) 0 0/100% 100% no-repeat;animation:foil 9s ease-in-out infinite alternate}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes foil{to{background-position:100% 0}}
-.title p{font-size:clamp(18px,1.6vw,21px);max-width:27em;margin:1em 0 2em;color:var(--soft)}
+.title p{font-size:clamp(18px,1.6vw,21px);max-width:27em;margin:1.5em 0 2em;color:var(--soft)}
 .portrait{position:relative;overflow:hidden}
-.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 30%}
-.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),#1d090c00 38%),linear-gradient(0deg,#1d090cb0,#1d090c00 40%),linear-gradient(180deg,#1d090cd0,#1d090c00 20%)}
-.nm{position:relative;display:inline-block}
-.star{position:absolute;fill:#fff3cf;z-index:1;animation:tw 4s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1) rotate(20deg)}}
+.portrait video{position:absolute;inset:0;width:100%;height:calc(100% - 4px);object-fit:cover;object-position:42% 30%}
+.portrait::after{content:"";position:absolute;inset:0 0 -1px;background:linear-gradient(90deg,var(--deep),#1d090c00 38%),linear-gradient(0deg,#1d090cb0,#1d090c00 40%),linear-gradient(180deg,#1d090cd0,#1d090c00 20%)}
+.pause{position:absolute;z-index:1;right:14px;bottom:14px;width:44px;height:44px;padding:11px;background:#1d090c80;border:0;border-radius:50%;cursor:pointer}
+.pause svg{display:block;fill:none;stroke:var(--cream);stroke-width:1.6}
+.pause .p2,.pause.off .p1{display:none}.pause.off .p2{display:inline}
+.pic{overflow:hidden;height:clamp(420px,46vw,640px)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.pic.tall{height:clamp(320px,34vw,460px);margin-top:36px}.pic.tall img{object-position:46% 30%}
+.pic img,.places img,.contact>img{animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.07)}}
+@keyframes tw{0%,100%{opacity:.45;transform:scale(.75)}50%{opacity:1;transform:scale(1.15)}}
 
 .btn{display:inline-block;padding:13px 30px;text-decoration:none;font-weight:500;color:#2a0e12;background:var(--foil) 0 0/220% 100%;transition:background-position .7s}
 .btn:hover{background-position:100% 0}
@@ -62,36 +76,40 @@ h1{font-size:clamp(58px,8.6vw,124px);line-height:1;animation:foil 9s ease-in-out
 .places img{width:100%;height:100%;object-fit:cover;display:block}
 .places figure::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(0deg,#1d090ce0,#1d090c00)}
 .places figcaption{position:absolute;z-index:1;left:22px;bottom:16px}
-.places b{font-size:clamp(24px,2.6vw,36px)}
+.places b{font-size:clamp(18px,1.6vw,22px)}
 
 .music{background:#e1d3ae;color:#2a0e12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);font-weight:400}
 .music .txt{padding:clamp(56px,7vw,104px) 0 clamp(56px,7vw,104px) max(6vw,22px);max-width:640px;align-self:center}
 .music h2{background:none;color:#5a1f24;margin-bottom:.5em}
-.music img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:100% 30%;display:block}
+.music video{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:40% 50%;display:block}
 .music .btn{background:#2a0e12;color:#f3d796}
 .music .btn:hover{background:#5a1f24}
 .music :focus-visible{outline-color:#5a1f24}
 
 .events ul{list-style:none;margin:0;padding:0}
-.events li{font:400 clamp(23px,2.7vw,34px)/1.3 "Bodoni Moda",Didot,Georgia,serif;padding:.6em 0;border-bottom:1px solid #e8c27a55}
-.events li:first-child{padding-top:0}
+.events li{font:400 clamp(19px,1.8vw,23px)/1.3 "Bodoni Moda",Didot,Georgia,serif;padding:.6em 0;border-bottom:1px solid #e8c27a55}
+.events h2{margin-bottom:.6em}.events .two{align-items:center}
 
-.contact{background:var(--deep);text-align:center}
+.contact{background:#070304;position:relative;overflow:hidden;padding-block:clamp(110px,15vw,210px)}
+.contact>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.contact .in{position:relative}
 .mail{display:inline-block;font-size:clamp(20px,3vw,32px);margin:.7em 0 1.2em;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--gold);overflow-wrap:anywhere}
-.contact .row{justify-content:center}
 @media(max-width:760px){
 nav{display:none}
 .hero{grid-template-columns:minmax(0,1fr);min-height:0}
 .portrait{order:-1;height:min(118vw,62svh)}
-.portrait::after{background:linear-gradient(0deg,var(--deep),#1d090c00 45%),linear-gradient(180deg,#1d090cb0,#1d090c00 25%)}
-.title{padding:0 22px 64px;margin-top:-34px;z-index:1}
+.portrait::after{background:linear-gradient(0deg,var(--deep) 2%,#1d090c00 45%),linear-gradient(180deg,#1d090cb0,#1d090c00 25%)}
+.title{padding:20px 22px 64px;z-index:1}
 .two,.places{grid-template-columns:minmax(0,1fr)}
-.places figure{height:64vw}
+.places figure{height:112vw}.places figure:nth-child(2){height:86vw}
 .music{grid-template-columns:minmax(0,1fr)}
 .music .txt{padding:64px 22px 24px}
-.music img{min-height:0;height:92vw}
+.music video{min-height:0;height:84vw}
+.pic{height:116vw}.pic.tall{height:92vw}
+.contact{padding:72px 22px 290px}.contact>img{inset:auto 0 0;height:300px;object-position:70% 50%}
+h1{max-width:205px}
 }
-@media(prefers-reduced-motion:reduce){h1,.star{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.name,.mark path,.pic img,.places img,.contact>img{animation:none!important}.btn{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -101,16 +119,16 @@ nav{display:none}
 <nav aria-label="Main"><a href="#music" data-t="nMusic">Music</a><a href="#events" data-t="nEvents">Events</a><a href="#contact" data-t="nContact">Contact</a></nav>
 </header>
 <div class="title">
-<div class="nm"><h1>Franchini</h1><svg class="star" style="left:-14px;top:-12px;width:24px" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg><svg class="star" style="right:-26px;top:-20px;width:36px;animation-delay:1.4s" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg><svg class="star" style="right:22%;bottom:-6px;width:18px;animation-delay:2.6s" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg></div>
+<h1><svg class="mark" viewBox="-106 -106 212 212" aria-hidden="true"><defs><linearGradient id="au" gradientUnits="userSpaceOnUse" x1="-100" y1="-70" x2="100" y2="70"><stop stop-color="#b98436"/><stop offset=".25" stop-color="#f3d796"/><stop offset=".42" stop-color="#fff3cf"/><stop offset=".6" stop-color="#d6a450"/><stop offset=".8" stop-color="#f0d08a"/><stop offset="1" stop-color="#b98436"/></linearGradient></defs><path pathLength="1" d="M71.9 -69.4A100 100 0 1 0 100 0H-22"/><path pathLength="1" d="M-22 58V-58H40"/><path class="spark" d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg><span class="name"><span class="vh">Giosuè Fabio Franchini</span></span></h1>
 <p data-t="intro">Here you can find the most elegant and emotional music in circulation, in its various forms, with an eclectic and international sound.</p>
 <a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="listen">Listen to my new album</a>
 </div>
-<div class="portrait"><img src="img/franchini.jpg" alt="Franchini DJ"></div>
+<div class="portrait"><video src="video/console.mp4" poster="img/console.jpg" muted loop playsinline preload="metadata" aria-label="Franchini DJ"></video><button class="pause" type="button" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8 5v14M16 5v14"/><path class="p2" d="M8 5l11 7-11 7z"/></svg></button></div>
 </div>
 
 <main>
 <section class="band"><div class="in two">
-<h2 data-t="aboutH">An Italian DJ and producer on the French Riviera</h2>
+<div><h2 data-t="aboutH">An Italian DJ and producer on the French Riviera</h2><div class="pic tall"><img src="img/franchini.jpg" alt="Giosuè Fabio Franchini" loading="lazy"></div></div>
 <div>
 <p data-t="about1">Giosuè Fabio Franchini is an Italian DJ and producer active between the French Riviera and the international luxury entertainment circuit. His style is distinguished by an elegant and contemporary approach, blending international music, house, tribal, and soulful sounds into a refined and recognizable sound.</p>
 <p data-t="about2">Accustomed to performing in exclusive settings, including high-end restaurants, lounges, and prestigious venues, Franchini creates engaging sets that evolve naturally: from more sophisticated atmospheres to more energetic, dancefloor-oriented moments, always maintaining a strong stylistic imprint.</p>
@@ -119,9 +137,9 @@ nav{display:none}
 </div></section>
 
 <div class="places">
-<figure><img src="img/milano.jpg" alt="" loading="lazy"><figcaption><b>Milano</b></figcaption></figure>
-<figure><img src="img/montecarlo.jpg" alt="" loading="lazy"><figcaption><b>Montecarlo</b></figcaption></figure>
-<figure><img src="img/formentera.jpg" alt="" loading="lazy"><figcaption><b>Formentera</b></figcaption></figure>
+<figure><img src="img/milano.svg" alt="" loading="lazy"><figcaption><b>Milano</b></figcaption></figure>
+<figure><img src="img/montecarlo.svg" alt="" loading="lazy"><figcaption><b>Montecarlo</b></figcaption></figure>
+<figure><img src="img/formentera.svg" alt="" loading="lazy"><figcaption><b>Formentera</b></figcaption></figure>
 </div>
 
 <section class="music" id="music"><div class="txt">
@@ -129,22 +147,23 @@ nav{display:none}
 <p data-t="music1">His recording debut comes with “YSL,” a 2026-inspired reinterpretation of Delirium’s “Jesahel.” Created in collaboration with producer Mike Generale, the track perfectly encapsulates his artistic vision: a modern, elegant, and international dance soul sound, designed for sophisticated settings and a global audience.</p>
 <a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="spotify">Open on Spotify</a>
 </div>
-<img src="img/cuffie.jpg" alt="" loading="lazy">
+<video src="video/mani.mp4" poster="img/mani.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
 </section>
 
 <section class="band events" id="events"><div class="in two">
-<h2 data-t="eventsH">What can I do for you</h2>
+<div class="pic"><img src="img/fiori.jpg" alt="Giosuè Fabio Franchini" loading="lazy"></div>
+<div><h2 data-t="eventsH">What can I do for you</h2>
 <ul>
 <li data-t="e1">The most beautiful animated dinner</li>
 <li data-t="e2">Top class aperitif</li>
 <li data-t="e3">Soundtrack for fashion shows</li>
 <li data-t="e4">Your exclusive private party</li>
 <li data-t="e5">Wedding party</li>
-</ul>
+</ul></div>
 </div></section>
 </main>
 
-<footer class="band contact" id="contact"><div class="in">
+<footer class="band contact" id="contact"><img src="img/vinile.jpg" alt="" loading="lazy"><div class="in">
 <h2 data-t="contactH">Let’s get in touch</h2>
 <a class="mail" href="mailto:info@djfranchini.com">info@djfranchini.com</a>
 <div class="row"><a class="btn" href="mailto:info@djfranchini.com?subject=Info%20booking" data-t="book">Info booking</a><a href="https://www.instagram.com/franchinidj/">Instagram</a><a href="https://www.facebook.com/fabio.franchini.980">Facebook</a></div>
@@ -188,6 +207,12 @@ let l=new URLSearchParams(location.search).get('lang');
 if(!T[l])try{l=localStorage.getItem('lang')}catch(e){}
 if(!T[l])l=(navigator.language||'en').slice(0,2);
 set(T[l]?l:'en');
+const vids=[...document.querySelectorAll('video')],pause=document.querySelector('.pause');
+let still=matchMedia('(prefers-reduced-motion:reduce)').matches;const seen=new Set();
+const run=()=>{pause.classList.toggle('off',still);pause.setAttribute('aria-label',still?'Play':'Pause');vids.forEach(v=>{if(!still&&seen.has(v))v.play().catch(()=>{});else v.pause()})};
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));run()},{rootMargin:'120px'});
+vids.forEach(v=>{v.muted=true;io.observe(v)});
+pause.onclick=()=>{still=!still;run()};
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{set(b.id);try{localStorage.setItem('lang',b.id)}catch(e){}});
 }
 </script>
