@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Franchini DJ</title>
+<meta name="description" content="Giosuè Fabio Franchini, Italian DJ and producer. Elegant international, house, tribal and soulful music. Milano, Formentera, Montecarlo.">
+<meta name="theme-color" content="#2a0e12">
+<meta property="og:title" content="Franchini DJ">
+<meta property="og:description" content="Elegant, eclectic, international. Milano, Formentera, Montecarlo.">
+<meta property="og:image" content="https://djfranchini.com/img/montecarlo.jpg">
+<link rel="canonical" href="https://djfranchini.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232a0e12'/%3E%3Cpath d='M16 3q1 12 13 13-12 1-13 13-1-12-13-13 12-1 13-13z' fill='%23e8c27a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Figtree:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:dark;--wine:#2a0e12;--deep:#1d090c;--rose:#5a1f24;--cream:#f8ecdc;--soft:#dcc3ad;--gold:#e8c27a;
+--foil:linear-gradient(105deg,#b98436 0%,#f3d796 18%,#fffbe8 27%,#e2b45f 38%,#a9742b 52%,#f0d08a 68%,#fffdf0 76%,#d6a450 88%,#b98436 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--wine);color:var(--cream);font:300 17px/1.7 Figtree,"Helvetica Neue",sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,.places b{font-family:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1,h2{background:var(--foil) 0 0/220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance;padding-bottom:.12em}
+h2{font-size:clamp(34px,4.6vw,56px)}
+p{margin:0 0 1.2em}
+.band{padding:clamp(64px,9vw,128px) max(6vw,22px)}
+.in{max-width:1160px;margin:auto}
+
+.hero{min-height:min(100svh,900px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);position:relative;background:var(--deep)}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px max(6vw,22px)}
+nav{display:flex;gap:28px}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{color:var(--gold)}
+.lang{display:flex;gap:4px}
+.lang button{font:400 15px Figtree,sans-serif;min-width:44px;min-height:44px;background:none;border:0;border-bottom:1px solid transparent;color:var(--cream);cursor:pointer}
+.lang button:hover{color:var(--gold)}
+.lang [aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
+.title{align-self:center;padding:110px 24px 60px max(6vw,22px);position:relative}
+h1{font-size:clamp(58px,8.6vw,124px);line-height:1;animation:foil 9s ease-in-out infinite alternate}
+@keyframes foil{to{background-position:100% 0}}
+.title p{font-size:clamp(18px,1.6vw,21px);max-width:27em;margin:1em 0 2em;color:var(--soft)}
+.portrait{position:relative;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 30%}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),#1d090c00 38%),linear-gradient(0deg,#1d090cb0,#1d090c00 40%),linear-gradient(180deg,#1d090cd0,#1d090c00 20%)}
+.nm{position:relative;display:inline-block}
+.star{position:absolute;fill:#fff3cf;z-index:1;animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1) rotate(20deg)}}
+
+.btn{display:inline-block;padding:13px 30px;text-decoration:none;font-weight:500;color:#2a0e12;background:var(--foil) 0 0/220% 100%;transition:background-position .7s}
+.btn:hover{background-position:100% 0}
+.row{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.row a:not(.btn){padding:12px 0;text-underline-offset:6px;text-decoration-color:var(--gold);text-decoration-thickness:1px}
+
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,7vw,100px)}
+.two p:last-child{margin:0}
+
+.places{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:6px;background:var(--deep)}
+.places figure{margin:0;position:relative;height:clamp(300px,42vw,580px);overflow:hidden}
+.places img{width:100%;height:100%;object-fit:cover;display:block}
+.places figure::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(0deg,#1d090ce0,#1d090c00)}
+.places figcaption{position:absolute;z-index:1;left:22px;bottom:16px}
+.places b{font-size:clamp(24px,2.6vw,36px)}
+
+.music{background:#e1d3ae;color:#2a0e12;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);font-weight:400}
+.music .txt{padding:clamp(56px,7vw,104px) 0 clamp(56px,7vw,104px) max(6vw,22px);max-width:640px;align-self:center}
+.music h2{background:none;color:#5a1f24;margin-bottom:.5em}
+.music img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:100% 30%;display:block}
+.music .btn{background:#2a0e12;color:#f3d796}
+.music .btn:hover{background:#5a1f24}
+.music :focus-visible{outline-color:#5a1f24}
+
+.events ul{list-style:none;margin:0;padding:0}
+.events li{font:400 clamp(23px,2.7vw,34px)/1.3 "Bodoni Moda",Didot,Georgia,serif;padding:.6em 0;border-bottom:1px solid #e8c27a55}
+.events li:first-child{padding-top:0}
+
+.contact{background:var(--deep);text-align:center}
+.mail{display:inline-block;font-size:clamp(20px,3vw,32px);margin:.7em 0 1.2em;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:var(--gold);overflow-wrap:anywhere}
+.contact .row{justify-content:center}
+@media(max-width:760px){
+nav{display:none}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0}
+.portrait{order:-1;height:min(118vw,62svh)}
+.portrait::after{background:linear-gradient(0deg,var(--deep),#1d090c00 45%),linear-gradient(180deg,#1d090cb0,#1d090c00 25%)}
+.title{padding:0 22px 64px;margin-top:-34px;z-index:1}
+.two,.places{grid-template-columns:minmax(0,1fr)}
+.places figure{height:64vw}
+.music{grid-template-columns:minmax(0,1fr)}
+.music .txt{padding:64px 22px 24px}
+.music img{min-height:0;height:92vw}
+}
+@media(prefers-reduced-motion:reduce){h1,.star{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="hero">
+<header>
+<div class="lang" role="group" aria-label="Language"><button id="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button id="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button><button id="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button></div>
+<nav aria-label="Main"><a href="#music" data-t="nMusic">Music</a><a href="#events" data-t="nEvents">Events</a><a href="#contact" data-t="nContact">Contact</a></nav>
+</header>
+<div class="title">
+<div class="nm"><h1>Franchini</h1><svg class="star" style="left:-14px;top:-12px;width:24px" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg><svg class="star" style="right:-26px;top:-20px;width:36px;animation-delay:1.4s" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg><svg class="star" style="right:22%;bottom:-6px;width:18px;animation-delay:2.6s" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16z"/></svg></div>
+<p data-t="intro">Here you can find the most elegant and emotional music in circulation, in its various forms, with an eclectic and international sound.</p>
+<a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="listen">Listen to my new album</a>
+</div>
+<div class="portrait"><img src="img/franchini.jpg" alt="Franchini DJ"></div>
+</div>
+
+<main>
+<section class="band"><div class="in two">
+<h2 data-t="aboutH">An Italian DJ and producer on the French Riviera</h2>
+<div>
+<p data-t="about1">Giosuè Fabio Franchini is an Italian DJ and producer active between the French Riviera and the international luxury entertainment circuit. His style is distinguished by an elegant and contemporary approach, blending international music, house, tribal, and soulful sounds into a refined and recognizable sound.</p>
+<p data-t="about2">Accustomed to performing in exclusive settings, including high-end restaurants, lounges, and prestigious venues, Franchini creates engaging sets that evolve naturally: from more sophisticated atmospheres to more energetic, dancefloor-oriented moments, always maintaining a strong stylistic imprint.</p>
+<p data-t="about3">With a clear direction and a strong focus on sonic aesthetics, Giosuè Fabio Franchini positions himself as an artist capable of combining musical culture, lifestyle, and innovation, bringing a distinctive and recognizable identity to the contemporary music scene.</p>
+</div>
+</div></section>
+
+<div class="places">
+<figure><img src="img/milano.jpg" alt="" loading="lazy"><figcaption><b>Milano</b></figcaption></figure>
+<figure><img src="img/montecarlo.jpg" alt="" loading="lazy"><figcaption><b>Montecarlo</b></figcaption></figure>
+<figure><img src="img/formentera.jpg" alt="" loading="lazy"><figcaption><b>Formentera</b></figcaption></figure>
+</div>
+
+<section class="music" id="music"><div class="txt">
+<h2 data-t="musicH">“YSL”, the recording debut</h2>
+<p data-t="music1">His recording debut comes with “YSL,” a 2026-inspired reinterpretation of Delirium’s “Jesahel.” Created in collaboration with producer Mike Generale, the track perfectly encapsulates his artistic vision: a modern, elegant, and international dance soul sound, designed for sophisticated settings and a global audience.</p>
+<a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="spotify">Open on Spotify</a>
+</div>
+<img src="img/cuffie.jpg" alt="" loading="lazy">
+</section>
+
+<section class="band events" id="events"><div class="in two">
+<h2 data-t="eventsH">What can I do for you</h2>
+<ul>
+<li data-t="e1">The most beautiful animated dinner</li>
+<li data-t="e2">Top class aperitif</li>
+<li data-t="e3">Soundtrack for fashion shows</li>
+<li data-t="e4">Your exclusive private party</li>
+<li data-t="e5">Wedding party</li>
+</ul>
+</div></section>
+</main>
+
+<footer class="band contact" id="contact"><div class="in">
+<h2 data-t="contactH">Let’s get in touch</h2>
+<a class="mail" href="mailto:info@djfranchini.com">info@djfranchini.com</a>
+<div class="row"><a class="btn" href="mailto:info@djfranchini.com?subject=Info%20booking" data-t="book">Info booking</a><a href="https://www.instagram.com/franchinidj/">Instagram</a><a href="https://www.facebook.com/fabio.franchini.980">Facebook</a></div>
+</div></footer>
+
+<script>
+{
+const T={en:{},
+fr:{nMusic:"Musique",nEvents:"Événements",nContact:"Contact",
+intro:"Vous trouverez ici la musique la plus élégante et la plus émouvante du moment, sous toutes ses formes, avec un son éclectique et international.",
+listen:"Écouter mon nouvel album",
+aboutH:"Un DJ et producteur italien sur la Côte d’Azur",
+about1:"Giosuè Fabio Franchini est un DJ et producteur italien actif entre la Côte d’Azur et le circuit international du divertissement de luxe. Son style se distingue par une approche élégante et contemporaine, qui mêle musique internationale, house, tribal et sonorités soul en un son raffiné et reconnaissable.",
+about2:"Habitué aux cadres exclusifs, restaurants haut de gamme, lounges et lieux prestigieux, Franchini crée des sets captivants qui évoluent naturellement : des atmosphères les plus sophistiquées aux moments les plus énergiques, tournés vers la piste de danse, toujours avec une forte empreinte stylistique.",
+about3:"Avec une direction claire et une grande attention à l’esthétique sonore, Giosuè Fabio Franchini s’affirme comme un artiste capable d’unir culture musicale, art de vivre et innovation, en apportant une identité singulière et reconnaissable à la scène musicale contemporaine.",
+musicH:"« YSL », les débuts discographiques",
+music1:"Ses débuts discographiques arrivent avec « YSL », une réinterprétation de « Jesahel » des Delirium dans l’esprit de 2026. Créé en collaboration avec le producteur Mike Generale, le morceau résume parfaitement sa vision artistique : un son dance soul moderne, élégant et international, pensé pour des lieux sophistiqués et un public mondial.",
+spotify:"Ouvrir sur Spotify",eventsH:"Ce que je peux faire pour vous",
+e1:"Le plus beau des dîners animés",e2:"Apéritif de grande classe",e3:"Bande-son pour défilés de mode",e4:"Votre soirée privée exclusive",e5:"Fête de mariage",
+contactH:"Contactez-moi",book:"Infos et réservations"},
+it:{nMusic:"Musica",nEvents:"Eventi",nContact:"Contatti",
+intro:"Qui trovi la musica più elegante ed emozionante in circolazione, nelle sue varie forme, con un sound eclettico e internazionale.",
+listen:"Ascolta il mio nuovo album",
+aboutH:"Un DJ e producer italiano in Costa Azzurra",
+about1:"Giosuè Fabio Franchini è un DJ e producer italiano attivo tra la Costa Azzurra e il circuito internazionale dell’intrattenimento di lusso. Il suo stile si distingue per un approccio elegante e contemporaneo, che fonde musica internazionale, house, tribal e sonorità soul in un sound raffinato e riconoscibile.",
+about2:"Abituato a esibirsi in contesti esclusivi, tra ristoranti di alto livello, lounge e location prestigiose, Franchini crea set coinvolgenti che si evolvono con naturalezza: dalle atmosfere più sofisticate ai momenti più energici, pensati per la pista, sempre con una forte impronta stilistica.",
+about3:"Con una direzione chiara e una grande attenzione all’estetica sonora, Giosuè Fabio Franchini si propone come un artista capace di unire cultura musicale, lifestyle e innovazione, portando un’identità distintiva e riconoscibile nella scena musicale contemporanea.",
+musicH:"“YSL”, il debutto discografico",
+music1:"Il suo debutto discografico arriva con “YSL”, una reinterpretazione in chiave 2026 di “Jesahel” dei Delirium. Realizzato in collaborazione con il producer Mike Generale, il brano racchiude perfettamente la sua visione artistica: un sound dance soul moderno, elegante e internazionale, pensato per ambienti sofisticati e un pubblico globale.",
+spotify:"Apri su Spotify",eventsH:"Cosa posso fare per te",
+e1:"La più bella cena animata",e2:"Aperitivo di gran classe",e3:"Colonna sonora per sfilate di moda",e4:"La tua festa privata esclusiva",e5:"Festa di matrimonio",
+contactH:"Mettiamoci in contatto",book:"Info e booking"}};
+const els=[...document.querySelectorAll('[data-t]')];
+els.forEach(e=>T.en[e.dataset.t]=e.textContent);
+const set=l=>{
+  document.documentElement.lang=l;
+  els.forEach(e=>e.textContent=T[l][e.dataset.t]);
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.id===l));
+};
+let l=new URLSearchParams(location.search).get('lang');
+if(!T[l])try{l=localStorage.getItem('lang')}catch(e){}
+if(!T[l])l=(navigator.language||'en').slice(0,2);
+set(T[l]?l:'en');
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{set(b.id);try{localStorage.setItem('lang',b.id)}catch(e){}});
+}
+</script>
+</body>
+</html>
