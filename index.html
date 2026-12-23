@@ -80,17 +80,34 @@ nav a:hover{color:var(--gold)}
 .about .lead{font:400 clamp(18px,1.55vw,21px)/1.6 var(--serif);font-variation-settings:'opsz' 30;color:var(--cream);margin-bottom:1.4em}
 .about p:last-child{margin:0}
 
-.places{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);padding:0 var(--side) clamp(84px,11vw,168px);max-width:1560px;margin:auto}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,26px);width:min(520px,100% - 44px);margin:0 auto;padding-bottom:clamp(76px,8vw,120px)}
 .places figure{margin:0}
-.places .f{height:clamp(280px,36vw,540px);overflow:hidden}
+.places .f{aspect-ratio:4/5;overflow:hidden}
 .places img{width:100%;height:100%;object-fit:cover;display:block}
-.places figcaption{font:400 clamp(18px,1.5vw,21px)/1.3 var(--serif);text-align:center;padding-top:18px;color:var(--gold)}
+.places figcaption{font:400 16px/1.3 var(--serif);text-align:center;padding-top:12px;color:var(--gold)}
 
 .music{background:linear-gradient(160deg,#4a1520,var(--bordeaux) 45%,#2a0c13)}
 .music .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,8vw,120px);align-items:center}
 .music h2{margin-bottom:.8em}
 .music p{max-width:33em;margin-bottom:2.2em}
 .music .pic{aspect-ratio:1}.music video{object-position:40% 50%}
+
+/* dove suona: i due locali principali in un cerchio come quello del video */
+.where{text-align:center;padding-top:0}
+.where .sub{color:var(--soft);max-width:32em;margin:1.1em auto clamp(44px,5vw,72px)}
+.main2{display:flex;flex-wrap:wrap;justify-content:center;gap:44px clamp(40px,9vw,130px)}
+.main2 a,.others a,.sponsor a{text-decoration:none}
+.dish{display:grid;place-items:center;width:clamp(250px,25vw,340px);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle,#4a1520,#2c0d14 68%)}
+.dish svg{position:absolute;inset:-6%;width:112%;height:112%;fill:none;stroke:url(#au);stroke-width:.8;transition:rotate 1.1s cubic-bezier(.3,.7,.2,1)}
+.main2 a:hover svg{rotate:-40deg}
+.dish img{width:56%;height:auto}
+.dish .bb{width:60%;translate:0 6%}
+.main2 b{display:block;margin-top:38px;font:400 clamp(18px,1.6vw,22px)/1.35 var(--serif);font-variation-settings:'opsz' 30;color:var(--gold)}
+.others{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:36px clamp(36px,6vw,88px);margin-top:clamp(56px,6.5vw,92px)}
+.others a,.sponsor a{display:block;opacity:.82;transition:opacity .3s}
+.others a:hover,.sponsor a:hover{opacity:1}
+.others img,.sponsor img{display:block;height:auto}
+.sponsor{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 26px;margin-top:clamp(60px,7vw,100px);color:var(--soft);font-size:16px}
 
 /* la carta dei servizi, come un menu */
 .events .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,8vw,120px);align-items:center}
@@ -105,6 +122,7 @@ nav a:hover{color:var(--gold)}
 .contact .in{position:relative}
 .mail{display:inline-block;font:400 clamp(20px,2.3vw,28px)/1.4 var(--serif);margin:.9em 0 1.5em;text-decoration-thickness:1px;text-underline-offset:.35em;text-decoration-color:var(--gold);overflow-wrap:anywhere}
 @media(max-width:760px){
+.others{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:40px 24px}
 nav{display:none}
 header{justify-content:center;padding-top:14px}.lang{margin:0}
 .hero{grid-template-columns:minmax(0,1fr);min-height:0;gap:30px;padding:74px 22px 76px;background:radial-gradient(circle at 50% 28%,#4a1520 0,#300e16 38%,var(--deep) 74%)}
@@ -115,19 +133,18 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 .name{margin:auto;max-width:236px;aspect-ratio:338/106;-webkit-mask-image:url(img/nome-centrato.svg);mask-image:url(img/nome-centrato.svg)}
 .title p{margin:1.5em auto 2em}
 .about .in,.music .in,.events .in{grid-template-columns:minmax(0,1fr);gap:44px}
-.places{grid-template-columns:minmax(0,1fr);gap:40px}
 .row{gap:12px 14px;font-size:16px}.contact .btn{padding:14px 20px}
-.places .f{height:auto;aspect-ratio:4/5}.places figure:nth-child(2) .f{aspect-ratio:6/5}
+.events{padding-bottom:76px}
 .contact{padding:88px 22px 300px}.contact>img{inset:auto 0 0;height:300px;object-position:70% 50%}
 }
-@media(prefers-reduced-motion:reduce){.name,.spark,.pic img,.places img{animation:none!important}.btn{transition:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){.name,.spark,.pic img,.places img{animation:none!important}.btn,.dish svg{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <div class="hero">
 <header>
 <div class="lang" role="group" aria-label="Language"><button id="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button id="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button><button id="it" lang="it" aria-label="Italiano" aria-pressed="false">IT</button></div>
-<nav aria-label="Main"><a href="#music" data-t="nMusic">Music</a><a href="#events" data-t="nEvents">Events</a><a href="#contact" data-t="nContact">Contact</a></nav>
+<nav aria-label="Main"><a href="#music" data-t="nMusic">Music</a><a href="#events" data-t="nEvents">Events</a><a href="#where" data-t="nWhere">Venues</a><a href="#contact" data-t="nContact">Contact</a></nav>
 </header>
 <div class="title">
 <h1><svg class="mark" viewBox="-106 -106 212 212" aria-hidden="true"><path pathLength="1" d="M71.9 -69.4A100 100 0 1 0 100 0H-22"/><path pathLength="1" d="M-22 58V-58H40"/><path class="spark" d="M40 -76Q41.2 -59.2 58 -58Q41.2 -56.8 40 -40Q38.8 -56.8 22 -58Q38.8 -59.2 40 -76Z"/></svg><span class="name"><span class="vh">Giosuè Fabio Franchini</span></span></h1>
@@ -148,11 +165,6 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 </div>
 </div></section>
 
-<div class="places">
-<figure><div class="f"><img src="img/milano.svg" alt="" loading="lazy"></div><figcaption>Milano</figcaption></figure>
-<figure><div class="f"><img src="img/montecarlo.svg" alt="" loading="lazy"></div><figcaption>Montecarlo</figcaption></figure>
-<figure><div class="f"><img src="img/formentera.svg" alt="" loading="lazy"></div><figcaption>Formentera</figcaption></figure>
-</div>
 
 <section class="band music" id="music"><div class="in"><div>
 <h2 data-t="musicH">“YSL”, the recording debut</h2>
@@ -173,6 +185,28 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 <li data-t="e5">Wedding party</li>
 </ul></div>
 </div></section>
+
+<div class="places">
+<figure><div class="f"><img src="img/milano.svg" alt="" loading="lazy"></div><figcaption>Milano</figcaption></figure>
+<figure><div class="f"><img src="img/montecarlo.svg" alt="" loading="lazy"></div><figcaption>Montecarlo</figcaption></figure>
+<figure><div class="f"><img src="img/formentera.svg" alt="" loading="lazy"></div><figcaption>Formentera</figcaption></figure>
+</div>
+
+<section class="band where" id="where"><div class="in">
+<h2 data-t="whereH">Where you can hear me</h2>
+<p class="sub" data-t="where1">At the restaurants of Riccardo Giraudi’s Giraudi Group in Monte-Carlo.</p>
+<div class="main2">
+<a href="https://www.song-qi.com/monaco/" target="_blank" rel="noopener"><span class="dish"><svg viewBox="-106 -106 212 212" aria-hidden="true"><path d="M71.9 -69.4A100 100 0 1 0 100 0"/></svg><img src="img/loghi/songqi.png" alt="Song Qi Monte-Carlo" width="640" height="395" loading="lazy"></span><b data-t="days1">Thursday, Friday and Saturday</b></a>
+<a href="https://beefbar.com/monaco/" target="_blank" rel="noopener"><span class="dish"><svg viewBox="-106 -106 212 212" aria-hidden="true"><path d="M71.9 -69.4A100 100 0 1 0 100 0"/></svg><img src="img/loghi/beefbar.png" alt="Beefbar Monte-Carlo" width="680" height="546" class="bb" loading="lazy"></span><b data-t="days2">Sunday</b></a>
+</div>
+<div class="others">
+<a href="https://rumore.mc/" target="_blank" rel="noopener"><img src="img/loghi/rumore.png" alt="Rumore" width="420" height="201" style="width:136px" loading="lazy"></a>
+<a href="https://zeffirino-restaurant.com/monaco/" target="_blank" rel="noopener"><img src="img/loghi/zeffirino.png" alt="Zeffirino" width="480" height="211" style="width:150px" loading="lazy"></a>
+<a href="https://anahi-restaurants.com/" target="_blank" rel="noopener"><img src="img/loghi/anahi.png" alt="Anahi" width="440" height="117" style="width:138px" loading="lazy"></a>
+<a href="https://www.riccardogiraudi.com/cafe-lacoste/" target="_blank" rel="noopener"><img src="img/loghi/lacoste.png" alt="Le Café Lacoste" width="420" height="239" style="width:122px" loading="lazy"></a>
+</div>
+<div class="sponsor"><span data-t="sponsor">Lighting sponsor</span><a href="https://betopperdj.com/" target="_blank" rel="noopener"><img src="img/loghi/betopper.png" alt="Betopper" width="473" height="66" style="width:168px" loading="lazy"></a></div>
+</div></section>
 </main>
 
 <footer class="band contact" id="contact"><img src="img/vinile.jpg" alt="" loading="lazy"><div class="in">
@@ -184,7 +218,8 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 <script>
 {
 const T={en:{},
-fr:{nMusic:"Musique",nEvents:"Événements",nContact:"Contact",
+fr:{nWhere:"Lieux",whereH:"Où m’écouter",where1:"Dans les restaurants du Giraudi Group de Riccardo Giraudi, à Monte-Carlo.",days1:"Jeudi, vendredi et samedi",days2:"Dimanche",sponsor:"Sponsor lumière",
+nMusic:"Musique",nEvents:"Événements",nContact:"Contact",
 intro:"Vous trouverez ici la musique la plus élégante et la plus émouvante du moment, sous toutes ses formes, avec un son éclectique et international.",
 listen:"Écouter mon nouvel album",
 aboutH:"Un DJ et producteur italien sur la Côte d’Azur",
@@ -196,7 +231,8 @@ music1:"Ses débuts discographiques arrivent avec « YSL », une réinterprét
 spotify:"Ouvrir sur Spotify",eventsH:"Ce que je peux faire pour vous",
 e1:"Le plus beau des dîners animés",e2:"Apéritif de grande classe",e3:"Bande-son pour défilés de mode",e4:"Votre soirée privée exclusive",e5:"Fête de mariage",
 contactH:"Contactez-moi",book:"Infos et réservations"},
-it:{nMusic:"Musica",nEvents:"Eventi",nContact:"Contatti",
+it:{nWhere:"Locali",whereH:"Dove mi ascolti",where1:"Nei ristoranti del Giraudi Group di Riccardo Giraudi, a Monte-Carlo.",days1:"Giovedì, venerdì e sabato",days2:"Domenica",sponsor:"Sponsor luci",
+nMusic:"Musica",nEvents:"Eventi",nContact:"Contatti",
 intro:"Qui trovi la musica più elegante ed emozionante in circolazione, nelle sue varie forme, con un sound eclettico e internazionale.",
 listen:"Ascolta il mio nuovo album",
 aboutH:"Un DJ e producer italiano in Costa Azzurra",
