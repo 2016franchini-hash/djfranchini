@@ -67,7 +67,9 @@ nav a:hover{color:var(--gold)}
 .btn:hover,.btn:active{background-size:100% 100%;color:#260c11}
 .row{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center}
 .row a:not(.btn){padding:12px 0;text-underline-offset:7px;text-decoration-color:var(--gold);text-decoration-thickness:1px}
-.pic{overflow:hidden}
+/* foto e video come quadri: stessa cornice dei filmati delle luci */
+.pic{overflow:hidden;position:relative;box-sizing:border-box;border:clamp(3px,.45vw,5px) solid;border-color:#e9cf8f #b78d48 #8a6430 #cfa75f;box-shadow:0 22px 40px -8px rgba(0,0,0,.75),0 4px 10px rgba(0,0,0,.5)}
+.pic::after{content:"";position:absolute;inset:0;border:clamp(7px,1.3vw,16px) solid #12070a;pointer-events:none}
 .pic img,.pic video{width:100%;height:100%;object-fit:cover;display:block}
 .pic img,.places img{animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1)}to{transform:scale(1.05)}}
@@ -87,10 +89,13 @@ nav a:hover{color:var(--gold)}
 .places figcaption{font:400 16px/1.3 var(--serif);text-align:center;padding-top:12px;color:var(--gold)}
 
 .music{background:linear-gradient(160deg,#4a1520,var(--bordeaux) 45%,#2a0c13)}
-.music .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(36px,8vw,120px);align-items:center}
-.music h2{margin-bottom:.8em}
-.music p{max-width:33em;margin-bottom:2.2em}
-.music .pic{aspect-ratio:1}.music video{object-position:40% 50%}
+.music .in{text-align:center}
+.music h2{margin-bottom:1.2em}
+/* la copertina resta intera: il bordo scuro le sta intorno, non sopra */
+.cover{display:block;width:min(100%,440px);aspect-ratio:1;margin:0 auto 40px;background:#12070a}
+.cover::after{display:none}
+.cover img{box-sizing:border-box;padding:clamp(7px,1.3vw,16px);animation:none}
+.music .note{font-size:15px;line-height:1.65;color:var(--soft);max-width:42em;margin:36px auto 0}
 
 /* dove suona: i due locali principali in un cerchio come quello del video */
 .where{text-align:center;padding-top:0}
@@ -135,7 +140,7 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 .ring{stroke-width:.95}
 .name{margin:auto;max-width:236px;aspect-ratio:338/106;-webkit-mask-image:url(img/nome-centrato.svg);mask-image:url(img/nome-centrato.svg)}
 .title p{margin:1.5em auto 2em}
-.about .in,.music .in,.events .in{grid-template-columns:minmax(0,1fr);gap:44px}
+.about .in,.events .in{grid-template-columns:minmax(0,1fr);gap:44px}
 .row{gap:12px 14px;font-size:16px}.contact .btn{padding:14px 20px}
 .events{padding-bottom:76px}
 .contact{padding:88px 22px 300px}.contact>img{inset:auto 0 0;height:300px;object-position:70% 50%}
@@ -169,12 +174,11 @@ header{justify-content:center;padding-top:14px}.lang{margin:0}
 </div></section>
 
 
-<section class="band music" id="music"><div class="in"><div>
-<h2 data-t="musicH">“YSL”, the recording debut</h2>
-<p data-t="music1">His recording debut comes with “YSL,” a 2026-inspired reinterpretation of Delirium’s “Jesahel.” Created in collaboration with producer Mike Generale, the track perfectly encapsulates his artistic vision: a modern, elegant, and international dance soul sound, designed for sophisticated settings and a global audience.</p>
-<a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" data-t="spotify">Open on Spotify</a>
-</div>
-<div class="pic"><video src="video/mani.mp4" poster="img/mani.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+<section class="band music" id="music"><div class="in">
+<h2 data-t="musicH">The latest work by Fabio Franchini</h2>
+<a class="pic cover" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" target="_blank" rel="noopener"><img src="img/copertina.jpg" alt="Jesahel, Giosuè Fabio Franchini feat. Joel Francky" width="640" height="640" loading="lazy"></a>
+<a class="btn" href="https://open.spotify.com/album/50XVmzjmSahsERXjzNjX9N" target="_blank" rel="noopener" data-t="spotify">Open on Spotify</a>
+<p class="note" data-t="music1">His recording debut comes with “Jesahel”, feat. Joel Francky, a reinterpretation of the Delirium song in a modern key. Recorded in producer Mike Generale’s studio in Monte-Carlo, the track perfectly encapsulates his artistic vision: a modern, elegant and international dance soul sound, designed for sophisticated settings and a global audience.</p>
 </div></section>
 
 <section class="band events" id="events"><div class="in">
@@ -230,8 +234,8 @@ aboutH:"Un DJ et producteur italien sur la Côte d’Azur",
 about1:"Giosuè Fabio Franchini est un DJ et producteur italien actif entre la Côte d’Azur et le circuit international du divertissement de luxe. Son style se distingue par une approche élégante et contemporaine, qui mêle musique internationale, house, tribal et sonorités soul en un son raffiné et reconnaissable.",
 about2:"Habitué aux cadres exclusifs, restaurants haut de gamme, lounges et lieux prestigieux, Franchini crée des sets captivants qui évoluent naturellement : des atmosphères les plus sophistiquées aux moments les plus énergiques, tournés vers la piste de danse, toujours avec une forte empreinte stylistique.",
 about3:"Avec une direction claire et une grande attention à l’esthétique sonore, Giosuè Fabio Franchini s’affirme comme un artiste capable d’unir culture musicale, art de vivre et innovation, en apportant une identité singulière et reconnaissable à la scène musicale contemporaine.",
-musicH:"« YSL », les débuts discographiques",
-music1:"Ses débuts discographiques arrivent avec « YSL », une réinterprétation de « Jesahel » des Delirium dans l’esprit de 2026. Créé en collaboration avec le producteur Mike Generale, le morceau résume parfaitement sa vision artistique : un son dance soul moderne, élégant et international, pensé pour des lieux sophistiqués et un public mondial.",
+musicH:"Le dernier opus de Fabio Franchini",
+music1:"Ses débuts discographiques arrivent avec « Jesahel », feat. Joel Francky, une réinterprétation moderne du morceau des Delirium. Enregistré à Monte-Carlo dans le studio du producteur Mike Generale, le titre résume parfaitement sa vision artistique : un son dance soul actuel, élégant et international, pensé pour des lieux sophistiqués et un public mondial.",
 spotify:"Ouvrir sur Spotify",eventsH:"Ce que je peux faire pour vous",
 e1:"Le plus beau des dîners animés",e2:"Apéritif de grande classe",e3:"Bande-son pour défilés de mode",e4:"Votre soirée privée exclusive",e5:"Fête de mariage",
 contactH:"Contactez-moi",book:"Infos et réservations"},
@@ -243,8 +247,8 @@ aboutH:"Un DJ e producer italiano in Costa Azzurra",
 about1:"Giosuè Fabio Franchini è un DJ e producer italiano attivo tra la Costa Azzurra e il circuito internazionale dell’intrattenimento di lusso. Il suo stile si distingue per un approccio elegante e contemporaneo, che fonde musica internazionale, house, tribal e sonorità soul in un sound raffinato e riconoscibile.",
 about2:"Abituato a esibirsi in contesti esclusivi, tra ristoranti di alto livello, lounge e location prestigiose, Franchini crea set coinvolgenti che si evolvono con naturalezza: dalle atmosfere più sofisticate ai momenti più energici, pensati per la pista, sempre con una forte impronta stilistica.",
 about3:"Con una direzione chiara e una grande attenzione all’estetica sonora, Giosuè Fabio Franchini si propone come un artista capace di unire cultura musicale, lifestyle e innovazione, portando un’identità distintiva e riconoscibile nella scena musicale contemporanea.",
-musicH:"“YSL”, il debutto discografico",
-music1:"Il suo debutto discografico arriva con “YSL”, una reinterpretazione in chiave 2026 di “Jesahel” dei Delirium. Realizzato in collaborazione con il producer Mike Generale, il brano racchiude perfettamente la sua visione artistica: un sound dance soul moderno, elegante e internazionale, pensato per ambienti sofisticati e un pubblico globale.",
+musicH:"L’ultimo lavoro di Fabio Franchini",
+music1:"Il suo debutto discografico arriva con “Jesahel”, feat. Joel Francky, una reinterpretazione in chiave moderna del brano dei Delirium. Registrato a Monte-Carlo nello studio del producer Mike Generale, racchiude perfettamente la sua visione artistica: un sound dance soul attuale, elegante e internazionale, pensato per ambienti sofisticati e un pubblico globale.",
 spotify:"Apri su Spotify",eventsH:"Cosa posso fare per te",
 e1:"La più bella cena animata",e2:"Aperitivo di gran classe",e3:"Colonna sonora per sfilate di moda",e4:"La tua festa privata esclusiva",e5:"Festa di matrimonio",
 contactH:"Mettiamoci in contatto",book:"Info e booking"}};
